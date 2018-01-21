@@ -1,4 +1,3 @@
-# Building smartbox
 This document describes the build and install process in detail and explains what happens, if you run the _build.sh_ script in the _build/_ directory.
 Smartbox consists of several containers, one of which runs in privileged mode.
 The first thing to do is creating the images for those internal containers.
