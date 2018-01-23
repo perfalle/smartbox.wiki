@@ -26,4 +26,4 @@ Note, that these containers do not contain any python code.
 The code will be added in the install process, as the container images probably do not need to be rebuilt when the code changes.
 
 The last step is to copy additional resources, necessary for installing smartbox into _build/ansible_ directory.
-From that directory you can now [install](Installing smartbox) smartbox.
+From that directory you can now [[install|Installing smartbox]] smartbox.
