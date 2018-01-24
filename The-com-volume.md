@@ -30,7 +30,7 @@ These files are written by a rkt prepare command, cf. _flightcontrol/templates/r
 This directory contains the volumes of all smartbox services.
 
 ## Flight control
-Global and service specific states and errors and maybe all kind of logs are written to _/var/smartbox/com/flightcontrol_.
+Global and service specific states and errors and maybe all kinds of logs are written to _/var/smartbox/com/flightcontrol_.
 
 ## Web ui
 All configuration, that a user inputs via the web interface is stored in _/var/smartbox/com/webui_.
