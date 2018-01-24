@@ -9,14 +9,25 @@ Each of them has its own subdirectory, for which it is the only one with write p
 
 ## Host system
 The output of rkt commands (executed by systemd via unit files) are written to _/var/smartbox/com/host_.
-The following things are saved here:
-* ids of rkt images
-  * written by a rkt fetch command, cf. _flightcontrol/templates/fetching.service_ template
-* uuids of rkt containers
-  * written by a rkt prepare command, cf. _flightcontrol/templates/running.service_ template
-* volumes of the services
 > NOTE: Since some processes, that write to _/var/smartbox/com/host_ run as root on the host, they technically have the privilege to write the other _/var/smartbox/com_-subdirectories, too.
 
+This directory has the following subdirectories:
+
+**_/var/smartbox/com/host/imageids_**
+
+The files in this directory are named just like the corresponding smartbox service.
+Each file contains just the rkt image id of that service.
+These files are written by a rkt fetch command, cf. _flightcontrol/templates/fetching.service_ template.
+
+**_/var/smartbox/com/host/uuids_**
+
+The files in this directory are named just like the corresponding smartbox service.
+Each file contains just the rkt container/pod id (uuid) of the container/pod started for that service.
+These files are written by a rkt prepare command, cf. _flightcontrol/templates/running.service_ template
+
+**_/var/smartbox/com/host/volumes_**
+
+This directory contains the volumes of all smartbox services.
 
 ## Flight control
 Global and service specific states and errors and maybe all kind of logs are written to _/var/smartbox/com/flightcontrol_.
