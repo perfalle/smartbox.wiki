@@ -28,7 +28,7 @@ This is currently done with acbuild and the _build/resources/build_flightcontrol
 ## Fetch the container images from the VBS
 After the _build.sh_ script created the VBS and invoked the build inside it, we fetch the images via the vagrant scp command, that was installed before.
 
-Note, that these containers do not contain any python code.
+> NOTE: These containers do not contain any python code.
 The code will be added in the install process, as the container images probably do not need to be rebuilt when the code changes.
 
 The container images are copied into the _install/images_ directory.
