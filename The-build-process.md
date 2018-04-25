@@ -31,5 +31,5 @@ After the _build.sh_ script created the VBS and invoked the build inside it, we 
 Note, that these containers do not contain any python code.
 The code will be added in the install process, as the container images probably do not need to be rebuilt when the code changes.
 
-The last step is to copy additional resources, necessary for installing smartbox into _build/ansible_ directory.
-From that directory you can now [[install|Installing smartbox]] smartbox.
+The container images are copied into the _install/images_ directory.
+Now you can [[install|Installing smartbox]] smartbox from the _install_ directory.
