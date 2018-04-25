@@ -5,6 +5,12 @@ At the moment, internal containers are:
 * flightcontrol
 * webui
 
+## Requirements
+The build process requires the following software to be installed on your system:
+* virtualbox
+* vagrant
+* ansible
+
 ## Virtual build server
 To make the build as reproducible as possible, a virtual machine is created with vagrant and an ansible playbook.
 This approach also keeps the additional packages a developer has to install to work with smartbox at a minimum.
